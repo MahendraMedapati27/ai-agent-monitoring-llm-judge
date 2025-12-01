@@ -1,0 +1,33 @@
+# Core dependencies
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+opentelemetry-exporter-otlp>=1.20.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization (for Streamlit app)
+streamlit>=1.28.0
+requests>=2.31.0
+plotly>=5.17.0
+# Fix orjson compatibility
+orjson>=3.9.0
+
+# Cloud services (optional - uncomment as needed)
+# boto3>=1.28.0  # For AWS S3
+# snowflake-connector-python>=3.0.0  # For Snowflake
+# psycopg2-binary>=2.9.0  # For PostgreSQL
+# requests>=2.31.0  # For REST API connections
+
+# LLM clients
+groq>=0.4.0  # Groq for fast LLM inference
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+mypy>=1.5.0
